@@ -1,27 +1,14 @@
-# Portfolio Showcase Project
+# Vincent Otis Kisia, portfolio
 
-**This project is a portfolio showcasing my skills and projects. It is built using React.js and CSS to create a visually appealing and interactive experience for visitors.**
+Live at https://otis-ke.github.io/portfolio/
 
-## Features
+Built with React. Each section of the page has its own folder in `src/components`.
 
-- **Header Section:** Includes a picture and link buttons for LinkedIn, GitHub, and Twitter profiles.
-- **About Me Section:** Provides a brief introduction about myself along with statistics such as years of experience, projects completed, and languages I'm proficient in.
-- **Skills Section:** Showcases proficiency in various front-end languages and tech stack languages.
-- **Services Section:** Outlines services offered including full-stack development, mobile application development, and desktop development.
-- **Projects Section:** Highlights notable projects with links to live sites and GitHub repositories for further exploration.
-- **Contact Me Section:** Offers options to reach out via WhatsApp, email, and a contact form for direct messaging.
-- **Footer:** Contains links to all sections of the portfolio and social media profiles for easy navigation and connectivity.
-- **Responsive Design:** Fully responsive layout adapts seamlessly to different screen sizes, with a floating navigation bar for convenient section navigation.
+    npm install
+    npm start          # work on it at http://localhost:3000/portfolio
+    npm run build      # production build, with the page written out in full for search engines
+    npm run deploy     # build and publish to the gh-pages branch
 
-## Usage
-
-## Contributing
-
-Contributions are welcome! If you'd like to contribute to this project, please follow these steps:
-
-1. Fork the repository.
-2. Create a new branch (`git checkout -b feature/improvement`).
-3. Make your changes.
-4. Commit your changes (`git commit -am 'Add new feature'`).
-5. Push to the branch (`git push origin feature/improvement`).
-6. Create a new Pull Request.
+- Projects are listed in `src/components/portfolio/projects.js`
+- Pictures are in `public/img`
+- What Google reads about me (title, description, structured data) is in `public/index.html`

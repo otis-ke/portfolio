@@ -1,102 +1,14 @@
-.about_container {
-  display: grid;
-  grid-template-columns: 35% 50%;
-  gap: 15%;
-}
-
-.about_me {
-  width: 100%;
-  aspect-ratio: 1/1;
-  border-radius: 2rem;
-  background: linear-gradient(45deg, transparent, var(--color-primary),transparent);
-  display: grid;
-  place-items: center;
-}
-
-.about_me-image {
-  border-radius: 2rem;
-  overflow: hidden;
-  transform: rotate(10deg);  
-}
-
-.about_me-image:hover{
-   transform: rotate(0);
-}
-
-.about_cards {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.5rem;
-}
-
-.about_card {
-  background: var(--color-bg-variant);
-  border: 1px solid transparent;
-  border-radius: 1rem;
-  padding: 2rem;
-  text-align: center;
-}
-
-.about_card:hover {
-  background: transparent;
-  border-color: var(--color-primary-variant);
-  cursor: default;
-}
-
-.about_icon {
-  color: var(--color-primary);
-  font-size: 1.4rem;
-  margin-bottom: 1rem;
-}
-
-.about_card h5 {
-  font-size: 0.9rem;
-}
-
-.about_card small {
-  font-size: 0.7rem;
-  color: var(--color-light);
-}
-
-.about_content p {
-  margin: 2rem 0 2.6rem;
-  color: var(--color-white); 
-}
-
-@media screen and (max-width: 1024px){
-  .about_container {
-    grid-template-columns: 1fr;
-    gap: 0;
-  }
-
-  .about_me {
-    width: 50%;
-    margin: 2rem auto 4rem;
-  }
-
-  .about_content p {
-    margin: 1rem 0 1.5rem;
-  }
-}
-
-/*===== Media Query(Mobile)===*/
-@media screen and (max-width: 600px){
-  .about_me {
-    width: 65%;
-    margin: 0 auto 3rem;
-  }
-
-  .about_cards {
-    grid-template-columns: 1fr 1fr;
-    gap: 1rem;
-  }
-
-  .about_content {
-    text-align: center;
-  }
-
-  .about_content p {
-    margin: 1.5rem 0;
-  }
-
-}
+.about_container{display:grid;grid-template-columns:35% 1fr;gap:10%;align-items:start}
+.about_me{border-radius:2rem;background:linear-gradient(45deg,transparent,var(--teal),transparent)}
+.about_me img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:2rem;transform:rotate(10deg);transition:transform .7s var(--ease)}
+.about_me:hover img{transform:none}
+.about_cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.about_cards article,.contact_options article{background:var(--plum);border:1px solid transparent;border-radius:1rem;padding:1.6rem 1rem;text-align:center;transition:background .4s,border-color .4s}
+.about_cards article:hover,.contact_options article:hover{background:transparent;border-color:var(--teal)}
+.about_cards svg,.contact_options svg{margin:0 auto .7rem;font-size:1.6rem;color:var(--teal-text)}
+.about_cards h3{font-size:1rem}
+.about_cards small{display:block;color:var(--light);font-size:.82rem;line-height:1.5;margin-top:.2rem}
+.who{font-size:1.35rem;margin:2.2rem 0 .7rem}
+.about_content p{margin-bottom:1.1rem;max-width:40rem}
+.about_content p a{text-decoration:underline;text-underline-offset:.2em}
+.about_content .btn{margin-top:.8rem}

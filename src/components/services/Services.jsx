@@ -1,78 +1,26 @@
 import React from 'react'
 import './Services.css'
-
 import { GiBulletBill } from "react-icons/gi";
-const Services = () => {
-  return (
-   <section id='services'>
-     <h5>What I Offer</h5>
-      <h2>Services</h2>
-      <div className="container services_container">
-      <article className="services">
-          <div className="service_head">
-            <h3>Web Development</h3>
-          </div>
-          <ul className="service_list">
-            <li>
-              < GiBulletBill className="service_list-icon" />
-              <p> Responsive web design for a seamless user experience on various devices.</p>
-            </li>
-            <li>
-              <GiBulletBill  className="service_list-icon" />
-              <p>Front-end development using modern technologies like React.js.</p>
-            </li>
-            <li>
-              <GiBulletBill  className="service_list-icon" />
-              <p> Website optimization for improved performance and SEO.</p>
-            </li>
-          </ul>
+
+const services = [
+  ['Web Development', ['Websites and online shops that work on any screen.', 'Front ends in React and Next.js.', 'Speed and SEO, so people can find you on Google.']],
+  ['Mobile Development', ['Android and iPhone apps from one codebase with React Native.', 'Native Android apps in Kotlin.', 'Testing and fixing until it runs smoothly on real phones.']],
+  ['Desktop App Development', ['Windows applications in VB.NET.', 'Databases that keep your records safe and easy to search.', 'Point of sale systems for shops.']],
+]
+
+const Services = () => (
+  <section id="services">
+    <p className="over">What I Offer</p>
+    <h2>Services</h2>
+    <div className="container services_container">
+      {services.map(([title, points]) => (
+        <article className="service" key={title}>
+          <h3>{title}</h3>
+          <ul>{points.map((p) => <li key={p}><GiBulletBill /><p>{p}</p></li>)}</ul>
         </article>
-
-        <article className="services">
-          <div className="service_head">
-            <h3>Mobile Development </h3>
-          </div>
-          <ul className="service_list">
-            <li>
-              < GiBulletBill className="service_list-icon" />
-              <p>Cross-platform mobile app development with React Native.</p>
-            </li>
-            <li>
-              <GiBulletBill  className="service_list-icon" />
-              <p>Native Android app development with a focus on material design.</p>
-            </li>
-            <li>
-              <GiBulletBill  className="service_list-icon" />
-              <p> Comprehensive testing, debugging, and optimization for mobile apps.</p>
-            </li>
-          </ul>
-        </article>
-
-        <article className="services">
-          <div className="service_head">
-            <h3>Desktop App Development</h3>
-          </div>
-          <ul className="service_list">
-            <li>
-              < GiBulletBill className="service_list-icon" />
-              <p>VB.NET development for feature-rich Windows desktop applications. </p>
-            </li>
-            <li>
-              <GiBulletBill  className="service_list-icon" />
-              <p>Database management systems for efficient data storage and retrieval.</p>
-            </li>
-            <li>
-              <GiBulletBill  className="service_list-icon" />
-              <p>Customized Point of Sale (POS) systems and SAP integration solutions.</p>
-            </li>
-          </ul>
-        </article>
-
-        
-
-      </div>
-   </section>
-  )
-}
+      ))}
+    </div>
+  </section>
+)
 
 export default Services

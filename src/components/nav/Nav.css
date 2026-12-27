@@ -1,32 +1,6 @@
-nav {
-    background: rgba(0,0,0,0.3);
-    width: max-content;
-    padding: 0.7rem 1.7rem;
-    position: fixed;
-    z-index: 2;
-    left: 50%;
-    transform: translateX(-50%);
-    bottom: 2rem;
-    display: flex;
-    gap: 0.8rem;
-    border-radius: 3rem;
-    backdrop-filter: blur(15px);
-  }
-  
-  nav a {
-    background: transparent;
-    padding: 0.9rem;
-    border-radius: 50%;
-    display: flex;
-    color: var(--color-light);
-    font-size: 1.1rem;
-  }
-  
-  nav a:hover {
-    background: rgb(5, 36, 26);
-  }
-  
-  nav a.active {
-    background: var(--color-primary);
-    color: var(--color-bg);
-  }   
+nav{position:fixed;z-index:5;left:50%;bottom:1.8rem;transform:translateX(-50%);display:flex;gap:.8rem;padding:.7rem 1.7rem;border-radius:3rem;background:rgba(2,2,30,.72);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px)}
+nav a{position:relative;padding:.9rem;border-radius:50%;color:var(--light);font-size:1.15rem}
+nav a.active{color:var(--bg)}
+.pill{position:absolute;left:0;top:.7rem;width:2.95rem;height:2.95rem;border-radius:50%;background:var(--teal-text);transform:translateX(var(--x,0));transition:transform .55s cubic-bezier(.3,1.35,.5,1);visibility:hidden}
+.js .pill{visibility:visible}
+html:not(.js) nav a.active{background:var(--teal-text)}

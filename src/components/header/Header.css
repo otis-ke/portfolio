@@ -1,71 +1,9 @@
-header {
-  height: 100vh;
-  padding-top: 7rem;
-  overflow: hidden;
-}
-
-.header_container {
-  text-align: center;
-  height: 100%;
-  position: relative;
-}
-
-.cta {
-  margin-top: 2.5rem;
-  display: flex;
-  gap: 1.2rem;
-  justify-content: center;
-}
-
-.header_socials {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.8rem;
-  position: absolute;
-  left: 0;
-  bottom: 3rem;
-}
-
-.header_socials ::after {
-    content: '';
-    width: 1px;
-    height: 2rem;
-    background: var(--color-primary);
-}
-
-.me {
-  background: linear-gradient(var(--color-primary),transparent);
-  width: 22rem;
-  height: 30rem;
-  position: absolute;
-  left: calc(50% - 11rem);
-  margin-top: 4rem;
-  border-radius: 12rem 12rem 0 0;
-  overflow: hidden;
-  padding: 3rem 1.5rem 1.5rem 1.5rem;
-}
-
-.scroll_down {
-  position: absolute;
-  right: -2.3rem;
-  bottom: 5rem;
-  transform: rotate(90deg);
-  font-weight: 200;
-  font-size: 0.9rem;
-}
-
-
-
-
-@media screen and (max-width: 1024px){
-  header {
-    height: 70vh;
-  }
-}
-
-@media screen and (max-width: 600px){
-  header {
-    height: 100vh;
-  }
-}
+header{height:100vh;height:100svh;min-height:44rem;padding-top:clamp(3rem,9vh,6rem);overflow:hidden}
+.header_container{position:relative;height:100%;text-align:center}
+h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.2;margin:.2rem 0 .3rem}
+.me{position:absolute;left:50%;bottom:0;width:min(25rem,82vw);height:calc(100% - 11.5rem);max-height:39rem;margin-left:calc(min(25rem,82vw)/-2);border-radius:13rem 13rem 0 0;overflow:hidden;background:linear-gradient(var(--teal),transparent)}
+.me img{position:absolute;left:6%;bottom:6.500rem;width:88%;max-height:calc(100% - 9rem);object-fit:contain;object-position:bottom}
+.header_socials{position:absolute;left:0;bottom:3rem;display:grid;justify-items:center;gap:.9rem;font-size:1.25rem}
+.header_socials a{padding:.3rem}
+.header_socials::after{content:"";width:1px;height:3rem;background:var(--teal)}
+.scroll_down{position:absolute;right:-2.3rem;bottom:6rem;transform:rotate(90deg);font-size:.9rem}

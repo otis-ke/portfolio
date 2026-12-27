@@ -1,27 +1,21 @@
 import React from 'react'
 import './Header.css'
-import me from '../../assets/cut.png'
+import img from '../../img'
 import HeaderSocials from './HeaderSocials'
 
-const Header = () => {
-  return (
-    <header id="header">
+const Header = () => (
+  <header id="header">
     <div className="container header_container">
-      <h5>Hello I'm</h5>
-      <h1>Vincent Otis</h1>
-      <h5 className="text-light"> Software Engineer</h5>
-      <HeaderSocials />
-      <div className='me'>
-        <img src={me} alt="" />
+      <p className="hello">Hello I'm</p>
+      <h1>Vincent Otis Kisia</h1>
+      <p className="text-light">Software Engineer in Nairobi, Kenya</p>
+      <div className="me">
+        <img src={img('vincent-otis.webp')} width="620" height="692" alt="Vincent Otis Kisia, software engineer, in a navy suit and glasses" />
       </div>
-      
-
-      <a href="#contact" className="scroll_down">
-        Scroll Down
-      </a>
+      <HeaderSocials />
+      <a href="#about" className="scroll_down">Scroll Down</a>
     </div>
   </header>
-  )
-}
+)
 
 export default Header

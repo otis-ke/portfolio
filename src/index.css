@@ -1,125 +1,24 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;600&display=swap');
-
-
-* {
-  margin: 0;
-  padding: 0;
-  border: 0;
-  outline: 0;
-  box-sizing: border-box;
-  list-style: none;
-  text-decoration: none;
-}
-
-:root {
-  --color-bg: #020230;
-  --color-bg-variant: #391e52;
-  --color-primary:#0fa17d;
-  --color-primary-variant: rgba(36, 187, 22, 0.4);
-  --color-white: #fff;
-  --color-light: rgba(255,255,255,0.6);
-  --container-width-lg: 75%;
-  --container-width-md: 86%;
-  --container-width-sm: 90%;
-  --transition: all 400ms ease;
-}
-
-
-body {
-  font-family: 'Poppins', sans-serif;
-  background:  var(--color-bg);
-  color: var(--color-white);
-  line-height: 1.7;
-  background-image: url(../src/assets/bg-texture.png);
-}
-
-/* ====== General Style=======*/
-.container {
-  width:var(--container-width-lg);
-  margin: 0 auto;
-}
-
-h1,h2,h3,h4, h5 {
-  font-weight: 500;
-}
-
-h1{
-  font-size: 2.5rem;
-}
-
-section {
-  margin-top: 8rem;
-}
-
-section >h2, section > h5 {
-  text-align: center;
-  color: var(--color-light);
-}
-
-section > h2 {
-  color: var(--color-primary);
-  margin-bottom: 3rem;
-}
-
-.text-light {
-  color: var(--color-light);
-}
-
-a {
-  color: var(--color-primary);
-  transition: var(--transition);
-}
-
-a:hover {
-  color: var(--color-white);
-}
-
-.btn {
-  width: max-content;
-  display:inline-block;
-  color: var(--color-primary);
-  padding: 0.75rem 1.2rem;
-  border-radius: 0.4rem;
-  cursor: pointer;
-  border: 1px solid var(--color-primary);
-  transition: var(--transition);
-}
-
-.btn:hover {
-  background:var(--color-white);
-  color: var(--color-bg);
-  border-color: var(--color-bg);
-}
-
-.btn-primary {
-  background: var(--color-primary);
-  color: var(--color-bg);
-}
-
-img {
-  display: block;
-  width: 100%;
-  object-fit: cover;
-}
-
-/*===== Media Query(Tablet)===*/
-@media screen and (max-width: 1024px){
-  .container {
-    width: var(--container-width-md);
-  }
-
-  section {
-    margin-top: 6rem;
-  }
-}
-
-/*===== Media Query(Mobile)===*/
-@media screen and (max-width: 600px){
-  .container {
-    width: var(--container-width-sm);
-  }
-
-  section > h2 {
-    margin-bottom: 2rem;
-  }
-}
+@font-face{font-family:Poppins;src:url(./assets/fonts/poppins-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Poppins;src:url(./assets/fonts/poppins-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Poppins;src:url(./assets/fonts/poppins-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--bg:#020230;--plum:#391e52;--teal:#0fa17d;--teal-text:#19c79b;--violet:#5832e2;--green:#56ce26;--lime:#6be95f;--white:#fff;--light:rgba(255,255,255,.72);--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 1rem/1.7 Poppins,"Segoe UI",sans-serif;color:var(--white);background:var(--bg) url(./assets/bg-texture.png);overflow-x:clip}
+ul{list-style:none}
+img,svg{display:block}
+img{max-width:100%;height:auto}
+svg{width:1em;height:1em}
+h1,h2,h3,h4{font-weight:500;line-height:1.3}
+a{color:var(--teal-text);text-decoration:none;transition:color .3s,background .3s,border-color .3s}
+a:hover{color:#fff}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.container{width:min(75%,80rem);margin-inline:auto}
+section{padding-top:8rem}
+.over{text-align:center;color:var(--light);font-size:.9rem}
+h2{text-align:center;color:var(--teal-text);font-size:clamp(1.7rem,3vw,2.2rem);margin-bottom:3rem}
+.text-light{color:var(--light)}
+.btn{display:inline-block;font:500 1rem/1.4 Poppins,sans-serif;padding:.75rem 1.2rem;border:1px solid currentColor;border-radius:.4rem;cursor:pointer;transition:background .3s,color .3s,transform .3s var(--ease)}
+.btn:hover{transform:translateY(-3px)}
+.btn-primary{background:var(--teal);color:var(--bg);border-color:var(--teal);font-weight:600}
+.btn-primary:hover{background:#fff;color:var(--bg);border-color:#fff}

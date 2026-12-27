@@ -6,23 +6,26 @@ import Expirience from './components/expirience/Expirience'
 import Services from './components/services/Services'
 import Portfolio from './components/portfolio/Portfolio'
 import Contact from './components/contact/Contact'
-import Foooter from './components/footer/Footer'
-
+import Footer from './components/footer/Footer'
+import useRise from './useRise'
+import './App.css'
 
 const App = () => {
+  useRise()
+
   return (
-    <div>
-      <>
+    <>
       <Header />
       <Nav />
-      <About />
-      <Expirience />
-      <Services />      
-      <Portfolio />
-      <Contact />
-      <Foooter />
-      </>
-    </div>
+      <main>
+        <About />
+        <Expirience />
+        <Services />
+        <Portfolio />
+        <Contact />
+      </main>
+      <Footer />
+    </>
   )
 }
 
